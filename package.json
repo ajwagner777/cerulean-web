@@ -3,7 +3,7 @@
   "packageManager": "yarn@4.12.0",
   "scripts": {
     "start": "serve",
-    "build": "copyfiles index.html assets/* dist"
+    "build": "copyfiles index.html privacy/index.html terms/index.html assets/* dist"
   },
   "devDependencies": {
     "serve": "^14.2.5"
